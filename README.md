@@ -282,6 +282,7 @@ auto-generated **Swagger** API documentation.
 **Trịnh Minh Hoàng** — Full-Stack Developer
 
 <a href="mailto:trinhminhhoang2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-trinhminhhoang2004-F26B21?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2B1E16" /></a>
+<a href="https://www.linkedin.com/in/trinhminhhoang"><img src="https://img.shields.io/badge/LinkedIn-trinhminhhoang-F26B21?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2B1E16" /></a>
 <a href="https://www.facebook.com/hoang.trinh.680367"><img src="https://img.shields.io/badge/Facebook-Hoang%20Trinh-F26B21?style=for-the-badge&logo=facebook&logoColor=white&labelColor=2B1E16" /></a>
 <a href="https://github.com/hoangtmse183217"><img src="https://img.shields.io/badge/GitHub-hoangtmse183217-F26B21?style=for-the-badge&logo=github&logoColor=white&labelColor=2B1E16" /></a>
 
