@@ -31,6 +31,7 @@ designed, built and deployed **end-to-end by one developer**.
 > [!NOTE]
 > This is a **showcase repository**. The source code of oopsy is private because it runs a real business.
 > Screenshots, architecture and technical notes below describe the actual production system.
+
 ---
 
 ## 📌 Table of Contents
